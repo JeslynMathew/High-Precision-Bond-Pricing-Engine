@@ -99,4 +99,4 @@ tests/com/yubi/{testkit,pricing}     data/sample_bonds.csv     scripts/     .git
 ## Known limits
 
 Flat/zero-coupon/fixed-rate bullet bonds only (no amortising, callable, floating or ex-coupon periods).
-Holiday calendars are supplied as explicit date sets. See SUBMISSION.md §7 for scalability analysis.
+Holiday calendars are supplied as explicit date sets. See SUBMISSION.md for scalability analysis.
