@@ -1,10 +1,12 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 
 **Candidate Name:** Jeslyn Mathew
+
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE10888
 
 **GitHub Repository Link:** [URL]
-**Target Commit Hash:** [7–40 char SHA]
+
+**Target Commit Hash:** 290a0f8a3bbe542c2d0d38b5db36fd977e515ba1
 
 
 ## 1. Problem Definition
